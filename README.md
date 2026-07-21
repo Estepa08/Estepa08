@@ -41,22 +41,6 @@ Frontend-разработчик с опытом управления коман�
 
 ## 🚀 Проекты
 
-### [Health-react — платформа психометрической самодиагностики](https://github.com/Estepa08/health-react)
-
-Fullstack pet-проект: опросники, персональный дашборд с историей результатов, мини-игры на основе методологии когнитивных искажений.
-
-`React 19` `Vite` `Formik/Yup` `Recharts` `Express 5` `JWT` `Drizzle ORM` `PostgreSQL` `Docker` `GitHub Actions`
-
-<details>
-<summary>Подробнее</summary>
-
-- Клиент — React 19 + Vite, формы Formik/Yup, визуализация трендов Recharts
-- API — Express 5, JWT-аутентификация, Drizzle ORM поверх PostgreSQL (Neon)
-- CI (GitHub Actions) + SonarCloud
-- Деплой: Vercel (клиент), Docker на Railway (API)
-
-</details>
-
 ### [Slack-подобный чат (realtime)](https://github.com/Estepa08/frontend-project-12)
 
 `React 19` `Redux Toolkit` `React Router` `Socket.IO` `Playwright`
