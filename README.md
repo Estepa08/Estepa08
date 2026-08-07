@@ -41,6 +41,8 @@ Frontend-разработчик с опытом управления коман�
 
 ## 🚀 Проекты
 
+###  [Дневник настроения (Пет проект) (realtime)](https://github.com/Estepa08/moodly-project)
+
 ### [Slack-подобный чат (realtime)](https://github.com/Estepa08/frontend-project-12)
 
 `React 19` `Redux Toolkit` `React Router` `Socket.IO` `Playwright`
