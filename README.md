@@ -43,6 +43,20 @@ Frontend-разработчик с опытом управления коман�
 
 ###  [Дневник настроения (Пет проект) (realtime)](https://github.com/Estepa08/moodly-project)
 
+`React 19` `Vite` `Tailwin`d `Fastify` `Prisma` `PostgreSQL` `TypeScript`
+
+<details>
+<summary>Подробнее</summary>
+  
+- Monorepo: backend (Fastify+Prisma), frontend (React+Vite+Tailwind+Recharts), shared (типы)
+- Auth JWT, zod-валидация, rate-limit, безопасность (helmet, CORS)
+- Геймификация: «компаньоны» (pets) + плавающий диалог-пузырь
+- Offline-режим: синк дельт с tombstone-разметкой и инвалидацией кэша
+- Push-оповещения, графики настроения (Recharts)
+- Покрыт Vitest-тестами + e2e, CI, Docker, Makefile
+
+</details>
+
 ### [Slack-подобный чат (realtime)](https://github.com/Estepa08/frontend-project-12)
 
 `React 19` `Redux Toolkit` `React Router` `Socket.IO` `Playwright`
