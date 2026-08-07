@@ -19,7 +19,7 @@
 
 ## 👨‍💻 О себе
 
-Frontend-разработчик с опытом управления командой (7 лет, розница). В 2024 осознанно сменил профессию: самостоятельно изучал JavaScript/HTML/CSS ещё во время работы, затем прошёл Hexlet. Разрабатываю на React 19, Redux Toolkit, есть опыт fullstack-разработки (Express, PostgreSQL) и покрытия e2e-тестами (Playwright). Управленческий опыт помогает точно формулировать задачи — как для команды, так и при работе с AI-инструментами.
+Frontend-разработчик с опытом управления командой (7 лет, розница). В 2024 осознанно начал путь смены профессии: самостоятельно изучал JavaScript/HTML/CSS ещё во время работы, затем прошёл Hexlet. Разрабатываю на React 19, Redux Toolkit, есть опыт fullstack-разработки (Express, PostgreSQL) и покрытия e2e-тестами (Playwright). Управленческий опыт помогает точно формулировать задачи — как для команды, так и при работе с AI-инструментами.
 
 ---
 
@@ -43,7 +43,7 @@ Frontend-разработчик с опытом управления коман�
 
 ###  [Дневник настроения (Пет проект) (realtime)](https://github.com/Estepa08/moodly-project)
 
-`React 19` `Vite` `Tailwin`d `Fastify` `Prisma` `PostgreSQL` `TypeScript`
+`React 19` `Vite` `Tailwind` `Fastify` `Prisma` `PostgreSQL` `TypeScript`
 
 <details>
 <summary>Подробнее</summary>
