@@ -42,6 +42,7 @@ Frontend-разработчик с опытом управления коман�
 ## 🚀 Проекты
 
 ###  [Дневник настроения (Пет проект) (realtime + рабочий MVP)](https://github.com/Estepa08/moodly-project)
+https://mymoodly.ru/
 
 `React 19` `Vite` `Tailwind` `Fastify` `Prisma` `PostgreSQL` `TypeScript`
 
